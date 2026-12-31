@@ -1,0 +1,7 @@
+{
+  "version": "1.0.7",
+  "title": "Named Custom Tools",
+  "date": "2026-11-10",
+  "platforms": ["iOS", "Android"],
+  "notes": "Name and save a Custom tool (Pro). Each new strap of a saved tool asks only for the serial and the measurements, with its marks already in place. Rename or delete saved tools in Settings."
+}

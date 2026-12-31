@@ -1,0 +1,7 @@
+{
+  "version": "1.0.12",
+  "date": "2026-12-05",
+  "platforms": ["iOS"],
+  "title": "Inline LiDAR Lengths (Beta)",
+  "notes": "In TestFlight on LiDAR iPhones: measure consecutive length stations with the camera, with 3D touch markers. OD, ID and angles are still typed. TestFlight installs are told when the App Store version is ready."
+}

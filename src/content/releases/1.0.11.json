@@ -1,0 +1,8 @@
+{
+  "version": "1.0.11",
+  "webRev": "2026-11-19.2",
+  "title": "Make-Up Torque Reference",
+  "date": "2026-11-19",
+  "platforms": ["iOS", "Android", "Web"],
+  "notes": "Printed and PDF cards carry an OD / ID make-up torque reference strip in ft-lbs and kN-m, marked Verify mfr chart for proprietary and custom threads."
+}

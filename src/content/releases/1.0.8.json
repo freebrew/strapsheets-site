@@ -1,0 +1,8 @@
+{
+  "version": "1.0.8",
+  "webRev": "2026-11-17.4",
+  "title": "New Look and Themes",
+  "date": "2026-11-17",
+  "platforms": ["iOS", "Android", "Web"],
+  "notes": "A new Teal design with four looks to pick from: Teal, Sage, Graphite and Moss. The date range shows readable days with a calendar button, the Bent Housing and Spiral drawings are redrawn, and confirm screens follow the chosen look."
+}

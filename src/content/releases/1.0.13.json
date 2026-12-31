@@ -1,0 +1,8 @@
+{
+  "version": "1.0.13",
+  "webRev": "2026-12-31.1",
+  "title": "Custom Thread Make-Up Torque",
+  "date": "2026-12-31",
+  "platforms": ["iOS", "Android", "Web"],
+  "notes": "Enter a make-up torque in ft-lbs with a custom thread. It is saved with the entry and printed on the card in ft-lbs and kN-m."
+}

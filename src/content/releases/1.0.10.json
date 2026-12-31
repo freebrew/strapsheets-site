@@ -1,0 +1,8 @@
+{
+  "version": "1.0.10",
+  "webRev": "2026-11-19.1",
+  "title": "UBHO Seal Measure",
+  "date": "2026-11-19",
+  "platforms": ["iOS", "Android", "Web"],
+  "notes": "Pulser is now UBHO, with From BTM Seal and From TOP Seal boxes and an arrow on the drawing showing which seal was measured. Drawings and buttons no longer squish when the keyboard opens."
+}

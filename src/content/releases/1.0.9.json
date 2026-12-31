@@ -1,0 +1,8 @@
+{
+  "version": "1.0.9",
+  "webRev": "2026-11-18.5",
+  "title": "Seven Languages",
+  "date": "2026-11-18",
+  "platforms": ["iOS", "Android", "Web"],
+  "notes": "StrapSheets now reads in English, Spanish, Portuguese (Brazil), French, Arabic, Russian and Chinese, including PDF and print cards. The field you are typing in stays above the keyboard, and a lower MWD running total is no longer questioned."
+}
